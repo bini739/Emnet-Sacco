@@ -1,0 +1,6 @@
+{
+  "name": "Emnet Sacco Ltd",
+  "description": "Emnet Saving and Credit Cooperative Society (እምነት ቁጠባ እና ብድር ህብረት ስራ ማህበር) — Community savings accounts and accessible microfinance in Dilla.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
