@@ -25,13 +25,13 @@ const EASE_OUT_EXPO: [number, number, number, number] = [0.16, 1, 0.3, 1];
 const HERO_VIDEOS = [
   {
     id: 'welcome',
-    src: '/assets/aistudio/7693200658224237876_001_c1e01d21.mp4',
+    src: './assets/aistudio/7693200658224237876_001_c1e01d21.mp4',
     label: { en: 'Welcome', am: 'መግቢያ' },
     aria: 'Emnet Sacco official welcome and Dilla branch expansion message',
   },
   {
     id: 'tour',
-    src: '/assets/aistudio/video_2026-11-30_14-13-58_43266dca.mp4',
+    src: './assets/aistudio/video_2026-11-30_14-13-58_43266dca.mp4',
     label: { en: 'Office Tour', am: 'የቢሮ ጉብኝት' },
     aria: 'Emnet Sacco Dilla office tour and customer service overview',
   },
@@ -243,7 +243,7 @@ export const Hero: React.FC<HeroProps> = ({
               className="mt-10 pt-6 border-t border-slate-200 dark:border-slate-800 flex items-center gap-4"
             >
               <img
-                src="/assets/aistudio/photo_2026-11-30_14-13-42_3c90704f.jpg"
+                src="./assets/aistudio/photo_2026-11-30_14-13-42_3c90704f.jpg"
                 alt="Emnet Sacco Ltd official Amharic and English logo"
                 referrerPolicy="no-referrer"
                 className="h-12 w-auto rounded-md object-contain bg-white border border-slate-200/70 dark:border-slate-700 p-1 shrink-0"

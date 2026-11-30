@@ -29,7 +29,7 @@ export const HeritageSection: React.FC<HeritageSectionProps> = ({ lang }) => {
             >
               <figure className="relative aspect-[3/4] w-full rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 group">
                 <img
-                  src="/assets/aistudio/photo_2026-11-30_14-13-51_e031a83b.jpg"
+                  src="./assets/aistudio/photo_2026-11-30_14-13-51_e031a83b.jpg"
                   alt="Emnet Sacco branch manager consulting with women members in Dilla"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover object-center scale-[1.04] transition-transform duration-500 ease-out group-hover:scale-[1.07]"
@@ -55,7 +55,7 @@ export const HeritageSection: React.FC<HeritageSectionProps> = ({ lang }) => {
               <figure className="rounded-2xl overflow-hidden bg-slate-50 dark:bg-[#111930] border border-slate-200 dark:border-slate-800 p-4">
                 <div className="bg-white rounded-lg p-1.5">
                   <img
-                    src="/assets/aistudio/photo_2026-11-30_14-13-42_3c90704f.jpg"
+                    src="./assets/aistudio/photo_2026-11-30_14-13-42_3c90704f.jpg"
                     alt="Emnet Sacco Ltd official cooperative logo"
                     referrerPolicy="no-referrer"
                     className="w-full aspect-[4/3] object-contain rounded-md"
